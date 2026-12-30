@@ -1,0 +1,9 @@
+{
+  "gate_decision": "WARN",
+  "total_rules": 4,
+  "block_count": 0,
+  "warn_count": 1,
+  "info_count": 1,
+  "pass_count": 2,
+  "policy_name": "Default PQC Security Policy"
+}

@@ -1,0 +1,47 @@
+{
+  "policy_name": "Default PQC Security Policy",
+  "policy_version": "1.0",
+  "total_rules": 4,
+  "results": [
+    {
+      "rule_id": "PQC-001",
+      "name": "PQC Algorithm Detection",
+      "target": "PQC",
+      "detected_count": 8,
+      "condition": "exists",
+      "triggered": true,
+      "severity": "INFO",
+      "status": "INFO"
+    },
+    {
+      "rule_id": "PQC-002",
+      "name": "Classical Cryptography Detection",
+      "target": "CLASSICAL",
+      "detected_count": 3,
+      "condition": "exists",
+      "triggered": true,
+      "severity": "WARN",
+      "status": "WARN"
+    },
+    {
+      "rule_id": "PQC-003",
+      "name": "Unknown Algorithm Detection",
+      "target": "UNKNOWN",
+      "detected_count": 0,
+      "condition": "exists",
+      "triggered": false,
+      "severity": "WARN",
+      "status": "PASS"
+    },
+    {
+      "rule_id": "PQC-004",
+      "name": "Empty Asset Detection",
+      "target": "TOTAL",
+      "detected_count": 19,
+      "condition": "zero",
+      "triggered": false,
+      "severity": "BLOCK",
+      "status": "PASS"
+    }
+  ]
+}

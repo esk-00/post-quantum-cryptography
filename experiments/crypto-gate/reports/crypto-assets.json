@@ -1,0 +1,266 @@
+[
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\kem\\kem_ciphertext_tampering.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-KEM-768",
+        "category": "KEM",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          4,
+          8
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\kem\\kem_randomness.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-KEM-768",
+        "category": "KEM",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          3,
+          9
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\kem\\ml_kem.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-KEM-768",
+        "category": "KEM",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          4,
+          9
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\kem\\ml_kem_aes.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-KEM-768",
+        "category": "KEM",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          12,
+          16
+        ],
+        "parameters": {}
+      },
+      {
+        "algorithm": "OS CSPRNG",
+        "category": "Random Number Generation",
+        "library": "Python os",
+        "usage_count": 2,
+        "locations": [
+          25,
+          41
+        ],
+        "parameters": {
+          "requested_bytes": 12
+        }
+      },
+      {
+        "algorithm": "HKDF",
+        "category": "KDF",
+        "library": "cryptography",
+        "usage_count": 1,
+        "locations": [
+          28
+        ],
+        "parameters": {
+          "hash": "SHA-256",
+          "output_length_bytes": 32
+        }
+      },
+      {
+        "algorithm": "SHA-256",
+        "category": "Hash",
+        "library": "cryptography",
+        "usage_count": 1,
+        "locations": [
+          29
+        ],
+        "parameters": {}
+      },
+      {
+        "algorithm": "AES-GCM",
+        "category": "Authenticated Encryption",
+        "library": "cryptography",
+        "usage_count": 2,
+        "locations": [
+          42,
+          51
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\kem\\ml_kem_aes_tampering.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-KEM-768",
+        "category": "KEM",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          12,
+          16
+        ],
+        "parameters": {}
+      },
+      {
+        "algorithm": "OS CSPRNG",
+        "category": "Random Number Generation",
+        "library": "Python os",
+        "usage_count": 2,
+        "locations": [
+          25,
+          41
+        ],
+        "parameters": {
+          "requested_bytes": 12
+        }
+      },
+      {
+        "algorithm": "HKDF",
+        "category": "KDF",
+        "library": "cryptography",
+        "usage_count": 1,
+        "locations": [
+          28
+        ],
+        "parameters": {
+          "hash": "SHA-256",
+          "output_length_bytes": 32
+        }
+      },
+      {
+        "algorithm": "SHA-256",
+        "category": "Hash",
+        "library": "cryptography",
+        "usage_count": 1,
+        "locations": [
+          29
+        ],
+        "parameters": {}
+      },
+      {
+        "algorithm": "AES-GCM",
+        "category": "Authenticated Encryption",
+        "library": "cryptography",
+        "usage_count": 2,
+        "locations": [
+          42,
+          55
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\kem\\nonce_reuse.py",
+    "crypto_assets": [
+      {
+        "algorithm": "AES-GCM",
+        "category": "Authenticated Encryption",
+        "library": "cryptography",
+        "usage_count": 1,
+        "locations": [
+          7
+        ],
+        "parameters": {}
+      },
+      {
+        "algorithm": "OS CSPRNG",
+        "category": "Random Number Generation",
+        "library": "Python os",
+        "usage_count": 1,
+        "locations": [
+          10
+        ],
+        "parameters": {
+          "requested_bytes": 12
+        }
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\signature\\ml_dsa.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-DSA-65",
+        "category": "Signature",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          7,
+          14
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\signature\\ml_dsa_tampering.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-DSA-65",
+        "category": "Signature",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          7,
+          18
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\signature\\ml_dsa_workflow.py",
+    "crypto_assets": [
+      {
+        "algorithm": "ML-DSA-65",
+        "category": "Signature",
+        "library": "liboqs-python",
+        "usage_count": 2,
+        "locations": [
+          7,
+          22
+        ],
+        "parameters": {}
+      }
+    ]
+  },
+  {
+    "file": "D:\\post-quantum-cryptography\\pqc\\tls\\tls_inspect.py",
+    "crypto_assets": [
+      {
+        "algorithm": "TLS/SSL Context",
+        "category": "Transport Security",
+        "library": "Python ssl",
+        "usage_count": 1,
+        "locations": [
+          6
+        ],
+        "parameters": {}
+      }
+    ]
+  }
+]
