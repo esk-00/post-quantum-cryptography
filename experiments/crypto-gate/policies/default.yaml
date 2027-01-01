@@ -1,0 +1,32 @@
+policy:
+  name: "Default PQC Security Policy"
+  version: "1.0"
+
+rules:
+  - id: "PQC-001"
+    name: "PQC Algorithm Detection"
+    description: "Check whether PQC algorithms are detected."
+    target: "PQC"
+    condition: "exists"
+    severity: "INFO"
+
+  - id: "PQC-002"
+    name: "Classical Cryptography Detection"
+    description: "Check whether classical cryptographic algorithms are present."
+    target: "CLASSICAL"
+    condition: "exists"
+    severity: "WARN"
+
+  - id: "PQC-003"
+    name: "Unknown Algorithm Detection"
+    description: "Check whether unknown cryptographic assets exist."
+    target: "UNKNOWN"
+    condition: "exists"
+    severity: "WARN"
+
+  - id: "PQC-004"
+    name: "Empty Asset Detection"
+    description: "Block when no cryptographic assets are detected."
+    target: "TOTAL"
+    condition: "zero"
+    severity: "BLOCK"

@@ -1,0 +1,321 @@
+{
+  "total_assets": 19,
+  "summary": {
+    "PQC": 8,
+    "RANDOMNESS": 3,
+    "SUPPORTING": 4,
+    "CLASSICAL": 3,
+    "TRANSPORT": 1
+  },
+  "assets": [
+    {
+      "algorithm": "ML-KEM-768",
+      "category": "KEM",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        4,
+        8
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "category": "KEM",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        3,
+        9
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "category": "KEM",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        4,
+        9
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "category": "KEM",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        12,
+        16
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "OS CSPRNG",
+      "category": "Random Number Generation",
+      "library": "Python os",
+      "usage_count": 2,
+      "locations": [
+        25,
+        41
+      ],
+      "parameters": {
+        "requested_bytes": 12
+      },
+      "analysis": {
+        "classification": "RANDOMNESS",
+        "description": "Cryptographically secure random number generation",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "HKDF",
+      "category": "KDF",
+      "library": "cryptography",
+      "usage_count": 1,
+      "locations": [
+        28
+      ],
+      "parameters": {
+        "hash": "SHA-256",
+        "output_length_bytes": 32
+      },
+      "analysis": {
+        "classification": "SUPPORTING",
+        "description": "Supporting cryptographic primitive",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "SHA-256",
+      "category": "Hash",
+      "library": "cryptography",
+      "usage_count": 1,
+      "locations": [
+        29
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "SUPPORTING",
+        "description": "Supporting cryptographic primitive",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "AES-GCM",
+      "category": "Authenticated Encryption",
+      "library": "cryptography",
+      "usage_count": 2,
+      "locations": [
+        42,
+        51
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "CLASSICAL",
+        "description": "Classical cryptographic algorithm",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "category": "KEM",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        12,
+        16
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "OS CSPRNG",
+      "category": "Random Number Generation",
+      "library": "Python os",
+      "usage_count": 2,
+      "locations": [
+        25,
+        41
+      ],
+      "parameters": {
+        "requested_bytes": 12
+      },
+      "analysis": {
+        "classification": "RANDOMNESS",
+        "description": "Cryptographically secure random number generation",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "HKDF",
+      "category": "KDF",
+      "library": "cryptography",
+      "usage_count": 1,
+      "locations": [
+        28
+      ],
+      "parameters": {
+        "hash": "SHA-256",
+        "output_length_bytes": 32
+      },
+      "analysis": {
+        "classification": "SUPPORTING",
+        "description": "Supporting cryptographic primitive",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "SHA-256",
+      "category": "Hash",
+      "library": "cryptography",
+      "usage_count": 1,
+      "locations": [
+        29
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "SUPPORTING",
+        "description": "Supporting cryptographic primitive",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "AES-GCM",
+      "category": "Authenticated Encryption",
+      "library": "cryptography",
+      "usage_count": 2,
+      "locations": [
+        42,
+        55
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "CLASSICAL",
+        "description": "Classical cryptographic algorithm",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "AES-GCM",
+      "category": "Authenticated Encryption",
+      "library": "cryptography",
+      "usage_count": 1,
+      "locations": [
+        7
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "CLASSICAL",
+        "description": "Classical cryptographic algorithm",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "OS CSPRNG",
+      "category": "Random Number Generation",
+      "library": "Python os",
+      "usage_count": 1,
+      "locations": [
+        10
+      ],
+      "parameters": {
+        "requested_bytes": 12
+      },
+      "analysis": {
+        "classification": "RANDOMNESS",
+        "description": "Cryptographically secure random number generation",
+        "pqc_related": false
+      }
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "category": "Signature",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        7,
+        14
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "category": "Signature",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        7,
+        18
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "category": "Signature",
+      "library": "liboqs-python",
+      "usage_count": 2,
+      "locations": [
+        7,
+        22
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "PQC",
+        "description": "Post-Quantum Cryptography",
+        "pqc_related": true
+      }
+    },
+    {
+      "algorithm": "TLS/SSL Context",
+      "category": "Transport Security",
+      "library": "Python ssl",
+      "usage_count": 1,
+      "locations": [
+        6
+      ],
+      "parameters": {},
+      "analysis": {
+        "classification": "TRANSPORT",
+        "description": "Secure communication protocol",
+        "pqc_related": false
+      }
+    }
+  ]
+}

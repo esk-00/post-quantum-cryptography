@@ -1,0 +1,73 @@
+
+name: PQC Tools Scan
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  qscan:
+    name: qScan
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run qScan
+        uses: quantakrypto/pqc-tools@v1
+        with:
+          path: "./pqc"
+          severity-threshold: "high"
+          fail-on-findings: "false"
+          format: "sarif"
+          output: "qscan.sarif.json"
+
+      - name: Upload qScan report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qscan-report
+          path: qscan.sarif.json
+          if-no-files-found: ignore
+
+  qreadiness:
+    name: Q Readiness
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.27"
+
+      - name: Install Q Readiness
+        run: |
+          go install github.com/QuantatestGlobal/qverify/cmd/qreadiness@v1.0.1
+          echo "$(go env GOPATH)/bin" >> "$GITHUB_PATH"
+
+      - name: Run source scan
+        run: |
+          qreadiness source-scan \
+            -path ./pqc \
+            -format json \
+            -cbom-out ./qreadiness-cbom.json \
+            | tee ./qreadiness-report.json
+
+      - name: Upload Q Readiness reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qreadiness-report
+          path: |
+            qreadiness-cbom.json
+            qreadiness-report.json
+          if-no-files-found: ignore
